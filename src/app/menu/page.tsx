@@ -34,6 +34,7 @@ export default function MenuPage() {
     "Small tray (25pcs)": 18,
     "650-800mls": 20,
     "650-800ml": 20,
+    "650ml": 20,
     "1L": 25,
     "1LTR": 25,
     "2LTRS": 30,

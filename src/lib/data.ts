@@ -16,13 +16,13 @@ export const menuData: MenuItem[] = [
   {
     category: "Rice Dishes",
     name: "Smokey Jollof Rice",
-    prices: { "650-800mls": 8, "2L": 25, "4L": 45, "6L": 60, "20L": 125 },
+    prices: { "2L": 25, "4L": 45, "6L": 65, "20-24L": 125 },
     image: "/images/jollof-rice.jpg",
   },
   {
     category: "Rice Dishes",
     name: "Fried Rice",
-    prices: { "650-800mls": 8, "2L": 25, "4L": 45, "6L": 60, "20L": 125 },
+    prices: { "2L": 25, "4L": 45, "6L": 65, "20-24L": 125 },
     image: "/images/fried-rice.png",
   },
   {
@@ -36,33 +36,35 @@ export const menuData: MenuItem[] = [
   {
     category: "Proteins",
     name: "Peppered Chicken",
-    prices: { "10 pcs": 15 },
+    prices: { "10 pcs": 20 },
     note: "10 pieces",
     image: "/images/peppered-chicken.jpg",
   },
   {
     category: "Proteins",
     name: "Peppered Beef",
-    prices: { "10 pcs": 35 },
+    prices: { "10 pcs": 30 },
     note: "10 pieces",
     image: "/images/peppered-beef.jpg",
   },
   {
     category: "Proteins",
     name: "Peppered Ponmo",
-    prices: { "10 pcs": 25, "650-800mls": 10 },
+    prices: { "10 pcs": 25 },
+    note: "10 pieces",
     image: "/images/peppered ponmo.jpg",
   },
   {
     category: "Proteins",
     name: "Peppered Fish",
-    prices: { "10 pcs": 35, "20 pcs": 75 },
+    prices: { "10 pcs": 35 },
+    note: "10 pieces",
     image: "/images/grilled-peppered-fish.jpg",
   },
   {
     category: "Proteins",
     name: "Chicken Stew",
-    prices: { "650-800mls": 10, "2L": 35, "4L": 65, "6L": 95 },
+    prices: { "2L": 35, "4L": 65, "6L": 95 },
     image: "/images/stewed-chicken.jpg",
   },
   {
@@ -74,7 +76,7 @@ export const menuData: MenuItem[] = [
   {
     category: "Proteins",
     name: "Assorted Meat Stew",
-    prices: { "650-800mls": 10, "2L": 40, "4L": 70, "6L": 90 },
+    prices: { "2L": 40, "4L": 70, "6L": 90 },
     image: "/images/Assorted meat stew.png",
   },
   {
@@ -94,7 +96,7 @@ export const menuData: MenuItem[] = [
   {
     category: "Soups & Stews",
     name: "Ayamase / Ofada Sauce",
-    prices: { "650-800mls": 12, "2L": 45, "4L": 85, "6L": 115 },
+    prices: { "2L": 45, "4L": 85, "6L": 115 },
     image: "/images/ayamase.jpg",
   },
   {
@@ -156,8 +158,8 @@ export const menuData: MenuItem[] = [
   {
     category: "Pastries",
     name: "Meatpie / Fishroll",
-    prices: { "15 pcs": 20 },
-    note: "15 pieces",
+    prices: { "10 pcs": 20 },
+    note: "10 pieces",
     image: "/images/meatpie.jpg",
   },
   {
@@ -192,15 +194,15 @@ export const menuData: MenuItem[] = [
   {
     category: "Other Meals",
     name: "Beans and Aganyin Sauce",
-    prices: { "2L": 50, "4L": 90, "6L": 125 },
+    prices: { "2L": 45, "4L": 80, "6L": 115 },
     image: "/images/ewa-agonyin.jpg",
   },
   {
     category: "Other Meals",
     name: "Moin-Moin",
-    prices: { "Each (min 10)": 4.5 },
-    note: "£4.50 per wrap (minimum order 10 wraps)",
-    minOrder: 10,
+    prices: { "Each (min 7)": 4 },
+    note: "£4.00 per wrap (minimum order 7 wraps)",
+    minOrder: 7,
     image: "/images/moin-moin.jpg",
   },
   {
@@ -213,23 +215,21 @@ export const menuData: MenuItem[] = [
   {
     category: "Other Meals",
     name: "Ekuru",
-    prices: { "Each (min 10)": 3 },
-    note: "£3.00 per wrap (minimum order 10 wraps)",
-    minOrder: 10,
+    prices: { "Each (min 7)": 3 },
+    note: "£3.00 per wrap (minimum order 7 wraps)",
+    minOrder: 7,
     image: "/images/ekuru-and-sauce.jpg",
   },
   {
     category: "Other Meals",
     name: "Ekuru Sauce",
-    prices: { "1L": 25 },
-    note: "1 litre",
+    prices: { "650ml": 15, "1L": 25 },
     image: "/images/ekuru-and-sauce.jpg",
   },
   {
     category: "Other Meals",
     name: "Gizdodo",
-    prices: { "2L": 50, "4L": 90, "6L": 125 },
-    note: "Gizzard and plantain sauce",
+    prices: { on_order: true },
     image: "/images/giz-dodo.jpg",
   },
   {
